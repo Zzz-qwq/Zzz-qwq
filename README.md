@@ -10,15 +10,15 @@ I build AI tools, design agent workflows, and turn ideas into interactive protot
 ## 精选作品
 
 1. **桌面 AI 待办工具 · Desktop Todo**  
-   把聊天记录和会议纪要整理成候选任务。可以编辑、勾选，确认后再写入桌面清单。未配置 API Key 时可用本地规则整理。  
+   会开完了，接下来谁要做什么？把群聊或会议纪要贴进去，先审一遍带优先级的候选任务，再把确认过的事项加入桌面清单。不填 API Key 也能用本地规则整理。  
    [作品详情](https://zzz-qwq.github.io/projects/desktop-todo) · [GitHub](https://github.com/Zzz-qwq/desktop-todo)
 
 2. **AI Employee Center**  
-   把经营分析、增长运营和用户研究做成三个可体验的岗位工作台，用模拟数据和本地规则演示从输入、诊断到报告或行动计划的工作流。  
+   曝光涨了，转化却掉了，下一步该查什么？在经营分析、增长运营或用户研究工作台，用模拟数据体验如何找证据、做诊断，再生成报告或行动计划。Demo 由本地规则驱动。  
    [作品详情](https://zzz-qwq.github.io/projects/ai-employee) · [在线 Demo](https://zzz-qwq.github.io/ai-employee-center/) · [GitHub](https://github.com/Zzz-qwq/ai-employee-center)
 
 3. **乌合之帖 · Citogenesis**  
-   48 小时黑客松作品。在九幕第一人称互动叙事中，玩家调查帖子、照片和私信，拼出时间线，再决定如何回应。  
+   一条被转发四万次的帖子是你发的，可你不记得那晚发生了什么。翻手机、查照片、拼时间线，再决定如何回应。这是一个 48 小时黑客松互动叙事作品。  
    [作品详情](https://zzz-qwq.github.io/projects/citogenesis) · [在线试玩](https://zzz-qwq.github.io/citogenesis/) · [GitHub](https://github.com/Zzz-qwq/citogenesis)
 
 ## 更多探索
